@@ -1,0 +1,106 @@
+{
+  "LISTA 1 - SEMANA 1": {
+    "Definir unidad de negocio": [
+      "Nombre comercial",
+      "Marca temporal",
+      "Propuesta de valor",
+      "Modelo financiero"
+    ],
+    "Aprobar presupuesto": [
+      "Equipos",
+      "Software",
+      "RRHH",
+      "Marketing"
+    ],
+    "Definir catálogo de servicios": [
+      "Video corporativo",
+      "Reels",
+      "Fotografía",
+      "Cobertura eventos",
+      "IA Content"
+    ]
+  },
+  "LISTA 2 - SEMANA 2": {
+    "Contratar equipo núcleo": [
+      "Productor audiovisual",
+      "Videógrafo",
+      "Editor"
+    ],
+    "Comprar equipamiento": [
+      "Cámara",
+      "Audio",
+      "Iluminación",
+      "Drone"
+    ],
+    "Comprar software": [
+      "Adobe",
+      "CapCut",
+      "ChatGPT",
+      "ElevenLabs"
+    ]
+  },
+  "LISTA 3 - SEMANA 3": {
+    "Construir identidad comercial": [
+      "Logo",
+      "Presentación comercial",
+      "Landing page",
+      "Redes sociales"
+    ],
+    "Crear procesos": [
+      "Cotización",
+      "Producción",
+      "Edición",
+      "Entrega"
+    ]
+  },
+  "LISTA 4 - SEMANA 4": {
+    "Producción interna BEX": [
+      "Video corporativo BEX",
+      "Video Bille",
+      "Video Smart POS",
+      "Testimoniales"
+    ],
+    "Producción interna STRATIVA": [
+      "Reel activaciones",
+      "Caso de éxito",
+      "Aftermovie"
+    ]
+  },
+  "LISTA 5 - MES 2": {
+    "Construir portafolio": [
+      "10 reels",
+      "5 videos corporativos",
+      "3 testimoniales",
+      "2 aftermovies"
+    ],
+    "Crear casos de éxito": [
+      "BNB",
+      "Yape",
+      "Activaciones"
+    ],
+    "Crear paquetes comerciales": [
+      "Starter",
+      "Growth",
+      "Enterprise"
+    ]
+  },
+  "LISTA 6 - MES 3": {
+    "Prospección comercial": [
+      "Bancos",
+      "Retail",
+      "Consumo masivo",
+      "Telecom"
+    ],
+    "Conseguir primeros clientes": [
+      "10 reuniones",
+      "5 propuestas",
+      "3 cierres"
+    ],
+    "Crear dashboard comercial": [
+      "Leads",
+      "Cotizaciones",
+      "Ventas",
+      "Facturación"
+    ]
+  }
+}
